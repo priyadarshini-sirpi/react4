@@ -1,0 +1,35 @@
+.favorite-count {
+  text-align: center;
+  font-weight: bold;
+}
+
+.favorite-button {
+  float: right;
+  border: none;
+  background: transparent;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.details-favorite-button {
+  padding: 10px 14px;
+  border: none;
+  background: #333;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-bottom: 15px;
+}
+.favorites-filter {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: white;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.favorites-filter input {
+  flex: 0;
+}
